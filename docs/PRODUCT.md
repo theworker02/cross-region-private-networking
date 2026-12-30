@@ -248,4 +248,4 @@ Record decisions in architecture ADRs when implementation begins.
 
 ---
 
-*© 2026 [Rightsholder]. Proprietary — see `LICENSE`.*
+*© 2026 [Rightsholder]. MIT — see `LICENSE`.*

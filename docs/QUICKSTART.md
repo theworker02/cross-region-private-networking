@@ -30,7 +30,7 @@ cargo run -p fabric-cli -- doctor
 
 ## License reminder
 
-Proprietary — evaluation under written NDA only if granted; no production deploy until commercial license or acquisition. See [`../LICENSE`](../LICENSE).
+The MIT License permits production deployment. See [`../LICENSE`](../LICENSE).
 
 ## Next
 

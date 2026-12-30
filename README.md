@@ -9,7 +9,7 @@
   <a href="https://github.com/theworker02/cross-region-private-networking/releases/tag/v1.0.0"><img alt="freeze" src="https://img.shields.io/badge/code%20baseline-v1.0.0%20frozen-0B1F2A"/></a>
   <a href="https://github.com/theworker02/cross-region-private-networking/actions/workflows/pages.yml"><img alt="pages" src="https://img.shields.io/github/actions/workflow/status/theworker02/cross-region-private-networking/pages.yml?branch=master&label=Pages"/></a>
   <img alt="tests" src="https://img.shields.io/badge/tests-78%20passed-1F7A6B"/>
-  <img alt="license" src="https://img.shields.io/badge/license-proprietary-0B1F2A"/>
+  <img alt="license" src="https://img.shields.io/badge/license-MIT-0B1F2A"/>
   <a href="https://theworker02.github.io/cross-region-private-networking/"><img alt="site" src="https://img.shields.io/badge/GitHub%20Pages-live-0B1F2A"/></a>
 </p>
 
@@ -28,7 +28,7 @@
 | **Live site** | https://theworker02.github.io/cross-region-private-networking/ |
 | **Demo** | [SIMULATION](https://theworker02.github.io/cross-region-private-networking/demo.html) |
 | **Contact** | [Contact page](https://theworker02.github.io/cross-region-private-networking/contact.html) · [@theworker02](https://github.com/theworker02) |
-| **License** | Proprietary — sale / acquisition only ([`LICENSE`](./LICENSE)) |
+| **License** | MIT ([`LICENSE`](./LICENSE)) |
 | **Evaluate** | See [`acquisition/EVALUATION_GUIDE.md`](./acquisition/EVALUATION_GUIDE.md) |
 | **Readiness** | [`ACQUISITION_READINESS_REPORT.md`](./ACQUISITION_READINESS_REPORT.md) |
 
@@ -52,11 +52,11 @@ Serious diligence tree: product brief, ICP, competitive landscape, Render integr
 
 ## License
 
-**Proprietary — sale / acquisition only.** See [`LICENSE`](./LICENSE).
+**MIT.** See [`LICENSE`](./LICENSE).
 
 ---
 
-*© 2026 [Rightsholder]. All rights reserved. Independent project; not affiliated with Render.*
+*© 2026 [Rightsholder]. Independent project; not affiliated with Render.*
 
 ## Badges & release notes
 

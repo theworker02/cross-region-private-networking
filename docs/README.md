@@ -32,4 +32,4 @@ Buyer evaluation: [`../acquisition/EVALUATION_GUIDE.md`](../acquisition/EVALUATI
 Threat summary: [`../acquisition/THREAT_MODEL_SUMMARY.md`](../acquisition/THREAT_MODEL_SUMMARY.md)  
 Render insertion: [`../acquisition/RENDER_INSERTION_POINTS.md`](../acquisition/RENDER_INSERTION_POINTS.md)
 
-Independent project; not affiliated with Render. License: proprietary sale/acquisition only.
+Independent project; not affiliated with Render. Software license: MIT.
