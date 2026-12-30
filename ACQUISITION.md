@@ -9,7 +9,7 @@
 **Independence:** Independent project; **not affiliated with Render.**
 **Contact:** [GitHub @theworker02](https://github.com/theworker02)
 
-> **Notice:** Provided for acquisition and commercial-license discussions. **No production use** under root `LICENSE` until a written commercial license or completed acquisition/asset transfer. Not investment advice. Do not redistribute outside your deal team without written permission. See `LICENSE`, `TRADE_SECRETS.md`, `NOTICE.md`, and `acquisition/`.
+> **Notice:** Provided for acquisition and commercial-license discussions. The root MIT License permits production use of the software. Not investment advice. Do not redistribute outside your deal team without written permission. See `LICENSE`, `TRADE_SECRETS.md`, `NOTICE.md`, and `acquisition/`.
 
 ---
 
@@ -207,7 +207,7 @@ Summary: architecture choices, unpublished protocols, customer conversations, pr
 
 | Document | Purpose |
 |----------|---------|
-| `LICENSE` | Proprietary — no use/copy/modify/distribute/sublicense/production deploy until commercial license or acquisition |
+| `LICENSE` | MIT License |
 | `acquisition/` | Expanded diligence data room (v1.1.0) — start at `acquisition/README.md` |
 | `acquisition/PRODUCT_BRIEF.md` | Product brief for acquirer eng/product |
 | `acquisition/MARKET_AND_ICP.md` | ICP / complementary framing |

@@ -209,4 +209,4 @@ Optional transport: **PUBLIC_FABRIC_INGRESS_MTLS** (encrypted authenticated tran
 
 ---
 
-*© 2026 [Rightsholder]. Not a certification or warranty. Proprietary — see `LICENSE`.*
+*© 2026 [Rightsholder]. Not a certification or warranty. MIT — see `LICENSE`.*

@@ -212,4 +212,4 @@ WireGuard may still appear **under** the fabric as a transport implementation de
 
 ---
 
-*© 2026 [Rightsholder]. Proprietary — see `LICENSE`. CONFIDENTIAL when shared in diligence beyond public repo.*
+*© 2026 [Rightsholder]. MIT — see `LICENSE`. CONFIDENTIAL when shared in diligence beyond public repo.*

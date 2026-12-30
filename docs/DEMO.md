@@ -170,4 +170,4 @@ Keep this verbal; avoid disparagement:
 
 ---
 
-*© 2026 [Rightsholder]. Proprietary — see `LICENSE`.*
+*© 2026 [Rightsholder]. MIT — see `LICENSE`.*

@@ -9,7 +9,7 @@ default-members = ["crates/fabric-core", "crates/fabric-cli"]
 [workspace.package]
 version = "1.1.0"
 edition = "2021"
-license = "LicenseRef-Proprietary"
+license = "MIT"
 license-file = "LICENSE"
 authors = ["Rightsholder"]
 repository = "https://github.com/theworker02/cross-region-private-networking"
